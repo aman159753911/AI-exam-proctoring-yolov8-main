@@ -1,0 +1,12 @@
+# Core dependencies
+ultralytics==8.3.0
+opencv-python==4.10.0.84
+numpy==1.26.4
+
+# PyTorch (CPU version by default)
+torch==2.2.2
+torchvision==0.17.2
+torchaudio==2.2.2
+
+# Optional (useful for debugging / visualization)
+matplotlib==3.8.4
